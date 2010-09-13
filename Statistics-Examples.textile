@@ -53,7 +53,7 @@ Run the regression with the @linear-model@ function.
 (def x (sel plant-growth :cols [1 2]))
 (def lm (linear-model y x))</code></pre>
 
-Check the p-value of the F statistics for overall model fit:
+Check the p-value of the F statistic for overall model fit:
 
 <pre><code>(:f-prob lm) ;; returns 0.016</code></pre>
 
