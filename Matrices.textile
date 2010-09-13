@@ -137,6 +137,7 @@ We can also use @group-by@ in a destructuring bind (note: the groups are sorted 
     (add-box-plot trt2)
     view))</code></pre>
 
+<img src="http://incanter.org/images/examples/plant_growth_box.png" />
 
 
 
