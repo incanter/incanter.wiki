@@ -1,4 +1,4 @@
-*Creating Matrices*
+h2. Creating Matrices
 
 The @matrix@ function returns an instance of an incanter.Matrix, which is an extension of
 cern.colt.matrix.tdouble.impl.DenseColDoubleMatrix2D that implements the Clojure
@@ -39,7 +39,7 @@ of the matrix (in row-major order) to the @symmetric-matrix@ function:
    7 8 9 10])</code></pre>
 
 
-*Matrix Operations*
+h2. Matrix Operations
 
 Incanter includes 'vectorized' versions of standard math operations that operate on numbers, 
 Clojure sequences, and Incanter matrices, including:
@@ -56,7 +56,7 @@ Incanter also includes standard matrix operations, including @mmult@ (matrix mul
 @decomp-cholesky decomp-eigenvalue decomp-lu decomp-qr decomp-svd@
 
 
-*Manipulating Matrices*
+h2. Manipulating Matrices
 
 The incanter.Matrix class implements Clojure's ISeq interface, so operations that work on built-in
 sequences also work on matrices, include @first@, @rest@, @map@, @reduce@, @filter@, etc. 
@@ -78,6 +78,7 @@ Clojure's filter function can be used to filter rows:
 <pre></code>(filter #(> (nth % 1) 4) A) ; returns the rows where the second column is greater than 4.</code></pre>
 
 
-*References*
+h2. References
+
 * "Incanter API":http://incanter.org/docs/api
 *  "Parallel Colt":http://incanter.org/docs/parallelcolt/api
