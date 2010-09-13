@@ -32,6 +32,12 @@ h2. Histogram
 <img src="http://incanter.org/images/examples/gamma_hist.png" />
 <br /><br />
 
+
+<script src="http://gist.github.com/119687.js"></script>
+<img src="http://incanter.org/images/examples/hist_and_pdf.png" />
+<br /><br />
+
+
 h2. Scatter Plot
 
 <script src="http://gist.github.com/99153.js"></script> </br>
