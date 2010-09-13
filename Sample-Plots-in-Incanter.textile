@@ -1,3 +1,14 @@
+* <a href="#line">Line plots</a>
+* <a href="#box">Box plots</a>
+* <a href="#hist">Histograms</a>
+* <a href="#scatter">Scatter plots</a>
+* <a href="#qq">QQ plots</a>
+* <a href="#trace">Trace plots</a>
+* <a href="#ba">Bland-Altman plots</a>
+
+
+<a name="line"></a>
+
 h2. Line Plots
 
 <script src="http://gist.github.com/99168.js"></script> 
@@ -20,11 +31,16 @@ h2. Line Plots
 <img src="http://incanter.org/images/examples/sample_line_plot.png" />
 <br /><br />
 
+
+<a name="box"></a>
+
 h2. Box Plot
 
 <script src="http://gist.github.com/98678.js"></script> </br>
 <img src="http://incanter.org/images/examples/gamma_box_plot.png" />
 <br /><br />
+
+<a name="hist"></a>
 
 h2. Histogram
 
@@ -38,11 +54,15 @@ h2. Histogram
 <br /><br />
 
 
+<a name="scatter"></a>
+
 h2. Scatter Plot
 
 <script src="http://gist.github.com/99153.js"></script> </br>
 <img src="http://incanter.org/images/examples/mvn_scatter_plot.png" />
 <br /><br />
+
+<a name="qq"></a>
 
 h2. QQ Plots
 
@@ -51,11 +71,15 @@ h2. QQ Plots
 <img src="http://incanter.org/images/examples/qq_exp.png" />
 <br /><br />
 
+<a name="trace"></a>
+
 h2. Trace Plot
 
 <script src="http://gist.github.com/98705.js"></script> </br>
 <img src="http://incanter.org/images/examples/trace_plot.png" />
 <br /><br />
+
+<a name="ba"></a>
 
 h2. Bland-Altman Plot
 
