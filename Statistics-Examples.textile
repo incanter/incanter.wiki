@@ -125,7 +125,31 @@ h2. Principal Components Analysis
 
 The following is an example of using principal components analysis to project four dimensions of Edgar Anderson's Iris data onto two dimensions formed from the first two principal components, and then plotting the data with each species a different color in order to better see clustering.
 <br />
-<script src="http://gist.github.com/113850.js"></script>
+
+Load the necessary Incanter libraries
+<pre><code>(use '(incanter core stats charts datasets))</code></pre>
+
+Load the iris dataset
+<pre><code>(def iris (to-matrix (get-dataset :iris)))</code></pre>
+
+Run the pca on the first four columns only
+<pre><code>(def pca (principal-components (sel iris :cols (range 4))))</code></pre>
+
+Extract the first two principal components
+<pre><code>(def pc1 (sel (:rotation pca) :cols 0))
+(def pc2 (sel (:rotation pca) :cols 1))</code></pre>
+
+Project the first four dimension of the iris data onto the first two principal components
+<pre><code>(def x1 (mmult (sel iris :cols (range 4)) pc1)) 
+(def x2 (mmult (sel iris :cols (range 4)) pc2))</code></pre>
+
+Now plot the transformed data, coloring each species a different color
+<pre><code>(doto (scatter-plot (sel x1 :rows (range 50)) (sel x2 :rows (range 50))
+                    :x-label "PC1" :y-label "PC2" :title "Iris PCA")
+      (add-points (sel x1 :rows (range 50 100)) (sel x2 :rows (range 50 100)))
+      (add-points (sel x1 :rows (range 100 150)) (sel x2 :rows (range 100 150)))
+      view)</code></pre>
+
 <br />
 <img src="http://incanter.org/images/examples/iris_pca.png" />
 <br />
