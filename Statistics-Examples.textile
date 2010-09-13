@@ -69,6 +69,47 @@ The third coefficient (-0.371) represents the difference between the control and
 Unlike the t-tests comparing the two treatments with the control, the regression does not provide evidence that either treatment is significantly different than the control.
 
 
+h2. Bayesian Sampling of Model Parameters
+
+Sample distributions of the parameters from the previous linear-model can be obtained through Gibbs sampling with the @sample-model-params@ function. The estimates of the parameters, their standard errors, and confidence intervals can then be estimated from the resulting empirical distributions.
+
+Load the @bayes@ library and sample the model parameters:
+
+<pre><code>(use 'incanter.bayes) 
+(def samp-params (sample-model-params 5000 lm))</code></pre>
+
+View histograms of these distributions:
+
+<pre><code>(view (histogram (sel (:coefs samp-params) :cols 0)))</code></pre>
+
+<img src="http://incanter.org/images/examples/plant_grwth_b0_hist.png" />
+
+<pre><code>(view (histogram (sel (:coefs samp-params) :cols 1)))</code></pre>
+
+<img src="http://incanter.org/images/examples/plant_grwth_b1_hist.png" />
+
+<pre><code>(view (histogram (sel (:coefs samp-params) :cols 2)))</code></pre>
+
+<img src="http://incanter.org/images/examples/plant_grwth_b2_hist.png" />
+
+Compare the estimates of the coefficients from the OLS and the Bayesian estimates:
+
+<pre><code>(map mean (trans (:coefs samp-params))) ;; returns (5.033 0.494 -0.374)
+(:coefs lm) ;; returns (5.032 0.494 -0.371)</code></pre>
+
+and the estimates of the standard errors:
+
+<pre><code>(map sd (trans (:coefs samp-params))) ;; returns (0.207 0.293 0.288)
+(:std-errors lm) ;; returns (0.197 0.279 0.279)</code></pre>
+
+Finally, compare the estimates of the confidence intervals:
+
+<pre><code>(:coefs-95ci lm)
+(quantile (sel (:coefs samp-params) :cols 0) :probs [0.025 0.975])
+(quantile (sel (:coefs samp-params) :cols 1) :probs [0.025 0.975])
+(quantile (sel (:coefs samp-params) :cols 2) :probs [0.025 0.975])</code></pre>
+
+
 
 
 h2. Principal Components Analysis
