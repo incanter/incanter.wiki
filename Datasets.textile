@@ -52,6 +52,6 @@ The @:append@ option can be used to append instead of overwriting an existing fi
 
 h2. References
 
-For further information on using matrices in Incanter see:
+For further information on using datasets and matrices in Incanter see:
 
 * "Incanter API":http://incanter.org/docs/api
