@@ -1,5 +1,153 @@
 *For an excellent chart of probability distribution relationships, see* "http://www.johndcook.com/distribution_chart.html":http://www.johndcook.com/distribution_chart.html
 
+
+h3. Continuous Distributions 
+
+<table>
+<tr>
+<th>Distribution</th>
+<th>PDF Function</th>
+<th>CDF Function</th>
+<th>Sample Function</th>
+<th>Quantile Function</th>
+</tr>
+
+<tr>
+<td>Normal</td>
+<td>pdf-normal</td>
+<td>cdf-normal</td>
+<td>sample-normal</td>
+<td>quantile-normal</td>
+</tr>
+
+<tr>
+<td>Gamma</td>
+<td>pdf-gamma</td>
+<td>cdf-gamma</td>
+<td>sample-gamma</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Beta</td>
+<td>pdf-beta</td>
+<td>cdf-beta</td>
+<td>sample-beta</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Chi Square</td>
+<td>pdf-chisq</td>
+<td>cdf-chisq</td>
+<td>sample-chisq</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Student's T</td>
+<td>pdf-t</td>
+<td>cdf-t</td>
+<td>sample-t</td>
+<td>quantile-t</td>
+</tr>
+
+<tr>
+<td>Exponential</td>
+<td>pdf-exp</td>
+<td>cdf-exp</td>
+<td>sample-exp</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Uniform</td>
+<td>pdf-uniform</td>
+<td>cdf-uniform</td>
+<td>sample-uniform</td>
+<td></td>
+</tr>
+
+<tr>
+<td>F</td>
+<td>pdf-f</td>
+<td>cdf-f</td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
+
+
+h3. Discrete Distributions
+
+<table>
+<tr>
+<th>Distribution</th>
+<th>PDF Function</th>
+<th>CDF Function</th>
+<th>Sample Function</th>
+<th>Quantile Function</th>
+</tr>
+
+<tr>
+<td>Binomial</td>
+<td>pdf-binomial</td>
+<td>cdf-binomial</td>
+<td>sample-binomial</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Negative Binomial</td>
+<td>pdf-neg-binomial</td>
+<td>cdf-neg-binomial</td>
+<td>sample-neg-binomial</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Poisson</td>
+<td>pdf-poisson</td>
+<td>cdf-poisson</td>
+<td>sample-poisson</td>
+<td></td>
+</tr>
+
+</table>
+
+
+h3. Multivariate Continuous Distributions
+
+<table>
+<tr>
+<th>Distribution</th>
+<th>PDF Function</th>
+<th>CDF Function</th>
+<th>Sample Function</th>
+<th>Quantile Function</th>
+</tr>
+
+<tr>
+<td>Multivariate Normal</td>
+<td></td>
+<td></td>
+<td>sample-mvn</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Wishart</td>
+<td></td>
+<td></td>
+<td>sample-wishart</td>
+<td></td>
+</tr>
+
+</table>
+
+
+
 h1. Continuous Distributions
 
 h2. Normal Distributions
