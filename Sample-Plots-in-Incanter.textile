@@ -18,5 +18,8 @@
 <img src="http://incanter.org/images/examples/qq_exp.png" />
 <script src="http://gist.github.com/98700.js"></script>
 
+<img src="http://incanter.org/images/examples/trace_plot.png" />
+<script src="http://gist.github.com/98705.js"></script>
+
 <img src="http://incanter.org/images/examples/bland_altman_plot.png" />
 <script src="http://gist.github.com/98691.js"></script>
