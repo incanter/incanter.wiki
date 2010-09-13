@@ -121,6 +121,15 @@ To destructure by columns, transpose the matrix:
   {:x1 col1 :x2 col2 :x3 col3})</code></pre>
 
 
+h2. Destructuring Matrices by Group
+
+The @group-by@ function will take a matrix and one or more column indices and return a collection of sub-matrices based on the value(s) of those columns. For instance the following code will load the sample _plant-growth_ data set, and take the mean of first column (using the @:cols@ option in @group-by@) for each sub-group defined by the value of column two (the group variable).
+<pre><code>(use '(incanter core stats dataset))
+(def plant-growth (to-matrix (get-dataset :plant-growth)))
+(map mean (group-by plant-growth 1 :cols 0)) </code></pre>
+
+
+
 h2. References
 
 For further information on using matrices in Incanter see:
