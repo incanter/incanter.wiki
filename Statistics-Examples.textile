@@ -102,18 +102,20 @@ and the estimates of the standard errors:
 <pre><code>(map sd (trans (:coefs samp-params))) ;; returns (0.207 0.293 0.288)
 (:std-errors lm) ;; returns (0.197 0.279 0.279)</code></pre>
 
-Finally, compare the estimates of the confidence intervals:
-
+Finally, compare the estimates of the confidence intervals. First, the confidence intervals from OLS:
 <pre><code>(:coefs-95ci lm)
-;; returns ((4.628 5.4368) (-0.0788 1.066) (-0.943 0.201))
+;; returns ((4.628 5.4368) (-0.0788 1.066) (-0.943 0.201))</code></pre>
 
-(quantile (sel (:coefs samp-params) :cols 0) :probs [0.025 0.975])
-;; returns (4.634 5.429)
+The Bayesian CI for b0:
+<pre><code>(quantile (sel (:coefs samp-params) :cols 0) :probs [0.025 0.975])
+;; returns (4.634 5.429)</code></pre>
 
-(quantile (sel (:coefs samp-params) :cols 1) :probs [0.025 0.975])
-;; returns (-0.065 1.063)
+The Bayesian CI for b1:
+<pre><code>(quantile (sel (:coefs samp-params) :cols 1) :probs [0.025 0.975])
+;; returns (-0.065 1.063)</code></pre>
 
-(quantile (sel (:coefs samp-params) :cols 2) :probs [0.025 0.975])
+The Bayesian CI for b2:
+<pre><code>(quantile (sel (:coefs samp-params) :cols 2) :probs [0.025 0.975])
 ;;returns (-0.928 0.197)</code></pre>
 
 
