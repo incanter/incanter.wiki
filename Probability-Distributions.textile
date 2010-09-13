@@ -13,7 +13,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Normal</td>
+<td><a href="#normal">Normal</a></td>
 <td>pdf-normal</td>
 <td>cdf-normal</td>
 <td>sample-normal</td>
@@ -21,7 +21,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Gamma</td>
+<td><a href="#gamma">Gamma</a></td>
 <td>pdf-gamma</td>
 <td>cdf-gamma</td>
 <td>sample-gamma</td>
@@ -29,7 +29,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Beta</td>
+<td><a href="#beta">Beta</a></td>
 <td>pdf-beta</td>
 <td>cdf-beta</td>
 <td>sample-beta</td>
@@ -37,7 +37,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Chi Square</td>
+<td><a href="#chisq">Chi Square</a></td>
 <td>pdf-chisq</td>
 <td>cdf-chisq</td>
 <td>sample-chisq</td>
@@ -45,7 +45,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Student's T</td>
+<td><a href="#t">Student's T</a></td>
 <td>pdf-t</td>
 <td>cdf-t</td>
 <td>sample-t</td>
@@ -53,7 +53,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Exponential</td>
+<td><a href="#exp">Exponential</a></td>
 <td>pdf-exp</td>
 <td>cdf-exp</td>
 <td>sample-exp</td>
@@ -61,7 +61,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>Uniform</td>
+<td><a href="#uniform">Uniform</a></td>
 <td>pdf-uniform</td>
 <td>cdf-uniform</td>
 <td>sample-uniform</td>
@@ -69,7 +69,7 @@ h3. Continuous Distributions
 </tr>
 
 <tr>
-<td>F</td>
+<td><a href="#f">F</a></td>
 <td>pdf-f</td>
 <td>cdf-f</td>
 <td></td>
@@ -91,7 +91,7 @@ h3. Discrete Distributions
 </tr>
 
 <tr>
-<td>Binomial</td>
+<td><a href="#bin">Binomial</a></td>
 <td>pdf-binomial</td>
 <td>cdf-binomial</td>
 <td>sample-binomial</td>
@@ -99,7 +99,7 @@ h3. Discrete Distributions
 </tr>
 
 <tr>
-<td>Negative Binomial</td>
+<td><a href="#negbin">Negative Binomial</a></td>
 <td>pdf-neg-binomial</td>
 <td>cdf-neg-binomial</td>
 <td>sample-neg-binomial</td>
@@ -107,7 +107,7 @@ h3. Discrete Distributions
 </tr>
 
 <tr>
-<td>Poisson</td>
+<td><a href="#pois">Poisson</a></td>
 <td>pdf-poisson</td>
 <td>cdf-poisson</td>
 <td>sample-poisson</td>
@@ -149,6 +149,8 @@ h3. Multivariate Continuous Distributions
 
 
 h1. Continuous Distributions
+
+<a name="normal"></a>
 
 h2. Normal Distributions
 
@@ -231,6 +233,7 @@ Plot the inverse of the normal distribution
 
 
 
+<a name="gamma"></a>
 
 h2. Gamma Distributions
 
@@ -294,6 +297,7 @@ Make a histogram of a sample of 1000 Gamma deviates
 <img src="http://incanter.org/images/examples/prob/gamma_hist.png" />
 
 
+<a name="beta"></a>
 
 h2. Beta Distributions
 
@@ -356,6 +360,7 @@ Make a histogram of a sample of 1000 beta deviates.
 <img src="http://incanter.org/images/examples/prob/beta_hist.png" />
 
 
+<a name="chisq"></a>
 
 h2. Chi Square Distributions
 
@@ -423,6 +428,7 @@ Make a histogram of a sample of 1000 chi square deviates.
 
 
 
+<a name="t"></a>
 
 h2. Student's T Distribution
 
@@ -507,6 +513,7 @@ Plot the quantiles of the Student's t distribution.
 
 <img src="http://incanter.org/images/examples/prob/t_quant.png" />
 
+<a name="exp"></a>
 
 h2. Exponential Distributions
 
@@ -568,6 +575,8 @@ Make a histogram of a sample of 1000 Exponential deviates.
 <img src="http://incanter.org/images/examples/prob/exp_hist.png" />
 
 
+<a name="uniform"></a>
+
 h2. Uniform Distributions
 
 Examples of plots from the "Continuous Uniform Distribution":http://en.wikipedia.org/wiki/Uniform_distribution page at Wikipedia.
@@ -607,6 +616,8 @@ Make a histogram of a sample of 1000 standard normal deviates.
 
 <img src="http://incanter.org/images/examples/prob/unif_hist.png" />
 
+
+<a name="f"></a>
 
 h2. F Distributions
 
@@ -648,6 +659,7 @@ Plots of CDFs of different F distributions
 
 h1. Discrete Distributions
 
+<a name="bin"></a>
 
 h2. Binomial Distributions
 
@@ -708,6 +720,7 @@ Make a histogram of a sample of 1000 Exponential deviates
 
 
 
+<a name="negbin"></a>
 
 h2. Negative Binomial Distribution
 
@@ -770,6 +783,7 @@ Make a histogram of a sample of 1000 Exponential deviates.
 
 
 
+<a name="pois"></a>
 
 h2. Poisson Distributions
 
@@ -818,7 +832,7 @@ Make box-plots for each of the Poisson distributions.
 <img src="http://incanter.org/images/examples/prob/poisson_box.png" />
 
 
-Make a histogram of a sample of 1000 Exponential deviates.
+Make a histogram of a sample of 1000 Poisson deviates.
 
 <pre><code>(view (histogram (sample-poisson 1000 :lambda 10)
         :title "Poisson Histogram (lambda)"
