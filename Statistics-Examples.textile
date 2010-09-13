@@ -4,7 +4,7 @@
 * <a href="#ptest">Permutation test (means difference)</a>
 * <a href="#ptest_corr">Permutation test (correlation)</a>
 * <a href="#pca">Principal components analysis</a>
-
+* More examples available at the <a href="http://incanter.wordpress.com">Incanter blog</a>
 
 For a complete list of statistical functions, see the API documentation for the <a href="http://incanter.org/docs/api/#library-incanter.stats">incanter.stats</a> library.
 
