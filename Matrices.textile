@@ -78,39 +78,6 @@ Clojure's filter function can be used to filter rows:
 <pre><code>(filter #(> (nth % 1) 4) A) ; returns the rows where the second column is greater than 4.</code></pre>
 
 
-h2. Datasets
-
-Data can be read from a file using the @read-dataset@ function in the @incanter.io@ library:
-<pre><code>(use 'incanter.io)
-(def data (read-dataset "datafile.csv" :header true))
-</code></pre>
-
-The default delimiter is a comma, but other delimiters can be specified with the @:delim@ option.
-
-Incanter comes with sample data that can be loaded using the @incanter.datasets@ library. 
-To load and view Fisher's Iris dataset:
-<pre><code>(use '(incanter core datasets))
-(def iris (get-dataset :iris))
-(view iris)
-</code></pre>
-<img src="http://incanter.org/images/examples/iris_data.tiff" />
-<br />
-
-A dataset can be converted to a matrix, where non-numeric columns are converted to either 
-numeric codes or dummy variables, using the @to-matrix@ function. 
-<pre><code>(def iris-mat (to-matrix iris))
-(view iris-mat)
-</code></pre>
-<img src="http://incanter.org/images/examples/iris_mat.tiff" />
-<br />
-
-To convert the 'Species' column to two binary dummy-variables use the @dummies@ option.
-<pre><code>(def iris-dummy (to-matrix iris :dummies true))
-(view iris-dummy)
-</code></pre>
-<img src="http://incanter.org/images/examples/iris_dummy.tiff" />
-
-
 h2. References
 
 For further information on using matrices in Incanter see:
