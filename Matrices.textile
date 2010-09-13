@@ -128,6 +128,16 @@ The @group-by@ function will take a matrix and one or more column indices and re
 (def plant-growth (to-matrix (get-dataset :plant-growth)))
 (map mean (group-by plant-growth 1 :cols 0)) </code></pre>
 
+We can also use @group-by@ in a destructuring bind (note: the groups are sorted ONLY when a single column value is used to define them, otherwise the order of the returned groups is arbitrary)
+<pre><code>;; plot the plant groups
+(use 'incanter.charts)
+(let [[ctrl trt1 trt2] (group-by plant-growth 1 :cols 0)]
+  (doto (box-plot ctrl)
+    (add-box-plot trt1)
+    (add-box-plot trt2)
+    view))</code></pre>
+
+
 
 
 h2. References
