@@ -1,4 +1,5 @@
 
+
 * <a href="#ttest">Student's t-test</a>
 * <a href="#linreg">Linear regression with dummy variables</a>
 * <a href="#blinreg">Bayesian linear regression</a>
@@ -6,6 +7,7 @@
 * <a href="#pca">Principal components analysis</a>
 
 <a name="ttest"></a>
+
 h2. Student's t-test
 
 
@@ -42,6 +44,7 @@ Based on these results the third group (treatment 2) is statistically significan
 
 
 <a name="linreg"></a>
+
 h2. Linear Regression with Dummy Variables
 
 
@@ -77,6 +80,7 @@ The third coefficient (-0.371) represents the difference between the control and
 Unlike the t-tests comparing the two treatments with the control, the regression does not provide evidence that either treatment is significantly different than the control.
 
 <a name="blinreg"></a>
+
 h2. Bayesian Sampling of Model Parameters
 
 
@@ -129,6 +133,7 @@ The Bayesian CI for b2:
 
 
 <a name="ptest"></a>
+
 h2. Permutation Tests
 
 
@@ -209,6 +214,7 @@ Plot box-plots of the three permuted-means-diffs sequences
 
 
 <a name="pca"></a>
+
 h2. Principal Components Analysis
 
 
