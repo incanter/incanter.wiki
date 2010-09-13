@@ -1,0 +1,13 @@
+
+h2. Principal Components Analysis
+
+The following is an example of using principal components analysis to project four dimensions of the Fisher Iris data onto two dimensions formed from the first two principal components, and then plotting the data with each species a different color in order to better see clustering.
+<br />
+<script src="http://gist.github.com/113850.js"></script>
+<br />
+<img src="http://incanter.org/images/examples/iris_pca.png" />
+<br />
+
+
+
+More to come....
