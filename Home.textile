@@ -39,7 +39,8 @@ Finally, the motivation for creating Incanter is to provide R-like semantics (if
 *Documentation*
 
 * "Incanter API":http://incanter.org/docs/api/
-* "Parallel Colt API":http://incanter.org/docs/parallelcolt/api/
+* "Parallel Colt Java API":http://incanter.org/docs/parallelcolt/api/
+* "JFreeChart Java API":http://www.jfree.org/jfreechart/api/javadoc/index.html
 
 
 
