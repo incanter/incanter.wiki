@@ -52,5 +52,6 @@ h2. References
 
 For more information see:
 
+* "Student's t-test on Wikipedia":http://en.wikipedia.org/wiki/Student's_t-test
 * "PCA on Wikipedia":http://en.wikipedia.org/wiki/Principal_component_analysis
 * "Incanter API":http://incanter.org/docs/api
