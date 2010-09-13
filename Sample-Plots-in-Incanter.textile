@@ -3,59 +3,56 @@ h2. Line Plots
 <script src="http://gist.github.com/99168.js"></script> 
 </br>
 <img src="http://incanter.org/images/examples/normal_pdf_plot.png" />
-</br></br>
+<br /><br />
 
 <script src="http://gist.github.com/98686.js"></script>
 </br>
 <img src="http://incanter.org/images/examples/gamma_pdf.png" />
-</br></br>
-
+<br /><br />
 
 <script src="http://gist.github.com/98676.js"></script>
 </br>
 <img src="http://incanter.org/images/examples/gamma_cdf.png" />
-</br></br>
-
+<br /><br />
 
 <script src="http://gist.github.com/98560.js"></script> 
 </br>
 <img src="http://incanter.org/images/examples/sample_line_plot.png" />
-</br></br>
-
+<br /><br />
 
 h2. Box Plot
 
 <script src="http://gist.github.com/98678.js"></script> </br>
 <img src="http://incanter.org/images/examples/gamma_box_plot.png" />
-</br></br>
+<br /><br />
 
 h2. Histogram
 
 <script src="http://gist.github.com/98680.js"></script> </br>
 <img src="http://incanter.org/images/examples/gamma_hist.png" />
-</br></br>
+<br /><br />
 
 h2. Scatter Plot
 
 <script src="http://gist.github.com/99153.js"></script> </br>
 <img src="http://incanter.org/images/examples/mvn_scatter_plot.png" />
-</br></br>
+<br /><br />
 
 h2. QQ Plots
 
 <script src="http://gist.github.com/98700.js"></script> </br>
 <img src="http://incanter.org/images/examples/qq_normal.png" /> </br>
 <img src="http://incanter.org/images/examples/qq_exp.png" />
-</br></br>
+<br /><br />
 
 h2. Trace Plot
 
 <script src="http://gist.github.com/98705.js"></script> </br>
 <img src="http://incanter.org/images/examples/trace_plot.png" />
-</br></br>
+<br /><br />
 
 h2. Bland-Altman Plot
 
 <script src="http://gist.github.com/98691.js"></script> </br>
 <img src="http://incanter.org/images/examples/bland_altman_plot.png" />
-</br></br>
+<br /><br />
