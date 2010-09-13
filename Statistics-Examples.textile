@@ -103,7 +103,7 @@ and the estimates of the standard errors:
 (:std-errors lm) ;; returns (0.197 0.279 0.279)</code></pre>
 
 Finally, compare the estimates of the confidence intervals. First, the confidence intervals from OLS:
-<pre><code>(:coefs-95ci lm)
+<pre><code>(:coefs-ci lm)
 ;; returns ((4.628 5.4368) (-0.0788 1.066) (-0.943 0.201))</code></pre>
 
 The Bayesian CI for b0:
