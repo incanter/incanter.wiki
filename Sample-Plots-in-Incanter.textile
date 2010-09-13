@@ -14,6 +14,9 @@
 <img src="http://incanter.org/images/examples/gamma_hist.png" />
 <script src="http://gist.github.com/98680.js"></script>
 
+<img src="http://incanter.org/images/examples/mvn_scatter_plot.png" />
+<script src="http://gist.github.com/99153.js"></script>
+
 <img src="http://incanter.org/images/examples/qq_normal.png" />
 <img src="http://incanter.org/images/examples/qq_exp.png" />
 <script src="http://gist.github.com/98700.js"></script>
