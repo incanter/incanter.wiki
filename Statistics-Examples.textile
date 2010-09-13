@@ -78,7 +78,7 @@ Load the @bayes@ library and sample the model parameters:
 <pre><code>(use 'incanter.bayes) 
 (def samp-params (sample-model-params 5000 lm))</code></pre>
 
-View histograms of these distributions:
+View histograms of the distributions of the coefficients:
 
 <pre><code>(view (histogram (sel (:coefs samp-params) :cols 0)))</code></pre>
 
