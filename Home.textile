@@ -37,6 +37,7 @@ Finally, the motivation for creating Incanter is to provide R-like semantics (if
 
 <br/>
 *Documentation*
+
 * "Incanter Wiki":http://wiki.github.com/liebke/incanter
 * "Incanter API":http://incanter.org/docs/api/
 * "Clojure API":http://clojure.org/api
