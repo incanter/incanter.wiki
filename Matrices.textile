@@ -1,0 +1,83 @@
+*Creating Matrices*
+
+The @matrix@ function returns an instance of an incanter.Matrix, which is an extension of
+cern.colt.matrix.tdouble.impl.DenseColDoubleMatrix2D that implements the Clojure
+interface clojure.lang.ISeq. Therefore Clojure sequence operations can
+be applied to matrices. A matrix consists of a sequence of rows, where
+each row is a one-dimensional row matrix. One-dimensional matrices are,
+in turn, sequences of numbers. Equivalent to R's matrix function.
+
+To create a matrix, either pass a Clojure sequence (e.g. vector or list) of
+sequences to the matrix function:
+<pre><code>(def A (matrix [[1 2 3] [4 5 6] [7 8 9]])) ; produces a 3x3 matrix</code></pre>
+
+Or pass a 'one-dimensional' sequence along with the number of desired columns:
+<pre><code>(def A2 (matrix [1 2 3 4 5 6 7 8 9] 3)) ; produces the same 3x3 matrix</code></pre>
+
+Passing a sequence without the @ncol@ argument will produce a column vector:
+<pre><code>(def B (matrix [1 2 3 4 5 6 7 8 9])) ; produces a 9x1 column vector</code></pre>
+
+To create a matrix initialized with a single value, pass the initial value, the number of rows,
+and the number of columns to the @matrix@ function:
+<pre><code>(matrix 0 3 4) ; produces 3x4 matrix of zeros</code></pre>
+
+To create an identity matrix, use the @identity-matrix@ function:
+<pre><code>(identity-matrix 4) ; produces 4x4 identity matrix</code></pre>
+
+To create a diagonal matrix, pass a sequence of values for the diagonal to the @diag@ function:
+<pre><code>(diag [1 2 3 4]) ; produces 4x4 matrix with [1 2 3 4] along the diagonal</code></pre>
+And to extract the diagonal elements of a matrix, pass it to the diag function:
+<pre><code>(diag A) ; produces the sequence (1.0 5.0 9.0)</code></pre>
+
+To create a symmetric matrix, pass a sequence of values representing the lower-triangular elements
+of the matrix (in row-major order) to the @symmetric-matrix@ function:
+<pre><code>
+(symmetric-matrix 
+  [1
+   2 3
+   4 5 6
+   7 8 9 10])</code></pre>
+
+
+*Matrix Operations*
+
+Incanter includes 'vectorized' versions of standard math operations that operate on numbers, 
+Clojure sequences, and Incanter matrices, including:
+@plus minus mult div abs exp sqrt pow cos acos sin asin tan atan sum prod@. 
+
+To add two (or more) matrices together element-by-element use the @plus@ function:
+<pre><code>(plus A A2)</code></pre>
+
+To add a scalar to a matrix:
+<pre><code>(plus 3 A)</code></pre>
+
+Incanter also includes standard matrix operations, including @mmult@ (matrix multiplication),
+@solve@, @trans@, @det@, @trace@ and matrix decomposition: 
+@decomp-cholesky decomp-eigenvalue decomp-lu decomp-qr decomp-svd@
+
+
+*Manipulating Matrices*
+
+The incanter.Matrix class implements Clojure's ISeq interface, so operations that work on built-in
+sequences also work on matrices, include @first@, @rest@, @map@, @reduce@, @filter@, etc. 
+A two-dimensional matrix is a sequence of rows, which are in turn a sequence of doubles.
+
+<pre><code>(first A) ; produces a row matrix [1 2 3]
+(rest A) ; produces a sub matrix [[4 5 6] [7 8 9]]
+(first (first A)) ; produces 1.0
+(rest (first A)) ; produces a row matrix [2 3]</code></pre>
+
+
+Since @(plus row1 row2)@ adds the two rows element-by-element,
+@(reduce plus A)@ produces the sums of the columns.
+
+And since @(sum row1)@ sums the elements of the row, 
+@(map sum A)@ produces the sums of the rows.
+
+Clojure's filter function can be used to filter rows:
+<pre></code>(filter #(> (nth % 1) 4) A) ; returns the rows where the second column is greater than 4.</code></pre>
+
+
+*References*
+* "Incanter API":http://incanter.org/docs/api
+*  "Parallel Colt":http://incanter.org/docs/parallelcolt/api
