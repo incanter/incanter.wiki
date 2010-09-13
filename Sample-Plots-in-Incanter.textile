@@ -1,0 +1,3 @@
+<img src="http://incanter.org/images/examples/sample_line_plot.png" />
+
+<script src="http://gist.github.com/98560.js"></script>
