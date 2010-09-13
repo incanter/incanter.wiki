@@ -161,6 +161,8 @@ Plot a histogram of the permuted-means-diffs values.
 
 <pre><code>(view (histogram permuted-means-diffs1))</code></pre>
 
+<img src="http://incanter.org/images/examples/plant_grwth_perm_hist1.png" />
+
 Now, calculate the p-values for the difference in means between the control and treatment two.
 <pre><code>(def permuted-groups (sample-permutations 1000 (first groups) (last groups)))
 (def permuted-means-diffs2 (map means-diff (first permuted-groups) (second permuted-groups)))
@@ -192,6 +194,7 @@ Plot box-plots of the three permuted-means-diffs sequences
       (add-box-plot permuted-means-diffs3)
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/plant_grwth_box.png" />
 
 
 
