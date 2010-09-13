@@ -1,6 +1,8 @@
 h2. Student's t-test
 
+
 First, load the plant-growth sample data set.
+
 <pre><code>(use '(incanter core stats charts datasets))
 (def plant-growth (to-matrix (get-dataset :plant-growth)))</code></pre>
 
@@ -13,6 +15,9 @@ View box-plots of the three groups.
       (add-box-plot (last groups))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/plant_growth_box.png" />
+
+
 Create a vector of t-test results comparing the groups,
 <pre><code>(def t-tests [(t-test (second groups) :y (first groups))
               (t-test (last groups) :y (first groups))
@@ -21,7 +26,7 @@ Create a vector of t-test results comparing the groups,
 Print the p-values of the three groups,
 <pre><code>(map :p-value t-tests) ;; returns (0.250 0.048 0.009)</code></pre>
 
-Based on these results the first group (control) is not statistically signficantly different from the second group (treatment 1), the third group (treatment 2) is statistically significantly different than the control group, and treatment 1 and treatment 2 are statistically significantly different from each other.
+Based on these results the third group (treatment 2) is statistically significantly different from both the first group (control) and the second group (treatment 1).  However, treatment 1 is not statistically significantly different than the control group.
 
 
 
