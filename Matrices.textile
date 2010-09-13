@@ -80,5 +80,7 @@ Clojure's filter function can be used to filter rows:
 
 h2. References
 
+For further information on using matrices in Incanter see:
+
 * "Incanter API":http://incanter.org/docs/api
 *  "Parallel Colt":http://incanter.org/docs/parallelcolt/api
