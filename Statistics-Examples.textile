@@ -1,9 +1,12 @@
-
 * <a href="#ttest">Student's t-test</a>
 * <a href="#linreg">Linear regression with dummy variables</a>
 * <a href="#blinreg">Bayesian linear regression</a>
 * <a href="#ptest">Permutation tests</a>
 * <a href="#pca">Principal components analysis</a>
+
+
+For a complete list of statistical functions, see the API documentation for the <a href="http://incanter.org/docs/api/#library-incanter.stats">incanter.stats</a> library.
+
 
 <a name="ttest"></a>
 
