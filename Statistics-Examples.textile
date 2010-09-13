@@ -1,3 +1,30 @@
+h2. Student's t-test
+
+First, load the plant-growth sample data set.
+<pre><code>(use '(incanter core stats charts datasets))
+(def plant-growth (to-matrix (get-dataset :plant-growth)))</code></pre>
+
+Break the first column of the data into three groups based on  the treatment group variable (second column).
+<pre><code>(def groups (group-by plant-growth 1 :cols 0))</code></pre>
+
+View box-plots of the three groups.
+<pre><code>(doto (box-plot (first groups))
+      (add-box-plot (second groups))
+      (add-box-plot (last groups))
+      view)</code></pre>
+
+Create a vector of t-test results comparing the groups,
+<pre><code>(def t-tests [(t-test (second groups) :y (first groups))
+              (t-test (last groups) :y (first groups))
+              (t-test (second groups) :y (last groups))])</code></pre>
+
+Print the p-values of the three groups,
+<pre><code>(map :p-value t-tests) ;; returns (0.250 0.048 0.009)</code></pre>
+
+Based on these results the first group (control) is not statistically signficantly different from the second group (treatment 1), the third group (treatment 2) is statistically significantly different than the control group, and treatment 1 and treatment 2 are statistically significantly different from each other.
+
+
+
 h2. Principal Components Analysis
 
 The following is an example of using principal components analysis to project four dimensions of Edgar Anderson's Iris data onto two dimensions formed from the first two principal components, and then plotting the data with each species a different color in order to better see clustering.
