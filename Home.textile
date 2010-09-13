@@ -18,7 +18,7 @@ Motivation for a Lisp-based R-like statistical environment can be found in the p
 *Additional Clojure resources*
 
 * For a great introduction to programming in Clojure, read "Clojure - Functional Programming for the JVM.":http://ociweb.com/jnb/jnbMar2009.html by R. Mark Volkmann.
-* For even more depth, get the beta version of the book "Programming Clojure":http://www.pragprog.com/titles/shcloj/programming-clojure by Stuart Halloway.
+* For an even more extensive introduction, get the beta version of the book "Programming Clojure":http://www.pragprog.com/titles/shcloj/programming-clojure by Stuart Halloway.
 
 *Incanter examples*
 
