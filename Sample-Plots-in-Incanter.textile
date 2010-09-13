@@ -1,5 +1,7 @@
-
 h2. Line Plots
+
+<script src="http://gist.github.com/99168.js"></script>
+<img src="http://incanter.org/images/examples/normal_pdf_plot.png" />
 
 <script src="http://gist.github.com/98560.js"></script>
 <img src="http://incanter.org/images/examples/sample_line_plot.png" />
