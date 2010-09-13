@@ -87,7 +87,7 @@ Unlike the t-tests comparing the two treatments with the control, the regression
 h2. Bayesian Sampling of Model Parameters
 
 
-Sample distributions of the parameters from the previous linear-model can be obtained through Gibbs sampling with the @sample-model-params@ function. The estimates of the parameters, their standard errors, and confidence intervals can then be estimated from the resulting empirical distributions.
+Sample distributions of the parameters from the previous linear-model can be obtained through Gibbs sampling with the @sample-model-params@ function. The estimates of the parameters, their standard errors, and 95% intervals can then be estimated from the resulting empirical distributions.
 
 Load the @bayes@ library and sample the model parameters:
 
@@ -249,12 +249,12 @@ View a histogram of the correlations
 <img src="http://incanter.org/images/examples/arrests_perm_corr.png" />
 <br/><br/>
 
-And check out the mean, standard deviation, and 95% confidence interval for the null hypothesis:
+And check out the mean, standard deviation, and 95% interval for the null distribution:
 <pre><code>(mean permuted-corrs) ;; -0.001
 (sd permuted-corrs) ;; 0.14
 (quantile permuted-corrs :probs [0.025 0.975]) ;; (-0.278 0.289)</code></pre>
 
-The values returned by the quantile function are (-0.278 0.289), which means the original sample correlation of 0.259 is within the 95% interval of the null hypothesis, so the correlation is not statistically significant at an alpha level of 0.05.
+The values returned by the quantile function are (-0.278 0.289), which means the original sample correlation of 0.259 is within the 95% interval of the null distribution, so the correlation is not statistically significant at an alpha level of 0.05.
 
 
 
