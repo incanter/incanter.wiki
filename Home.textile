@@ -5,20 +5,24 @@ _Incanter is a Clojure-based, R-like statistical computing and graphics environm
 Motivation for a Lisp-based R-like statistical environment can be found in the paper "Back to the Future: Lisp as a Base for a Statistical Computing System":http://books.google.com/books?id=8Cf16JkKz30C&pg=PA21 by Ihaka and Lang. Motivation for a JVM-based Lisp can be found at the "Clojure website":http://clojure.org, and screencasts of several excellent Clojure talks by the language's creator, Rich Hickey, can be found at "clojure.blip.tv":http://clojure.blip.tv.
 
 
+*Additional Clojure resources*
+
+* For a great introduction to programming in Clojure, read "Clojure - Functional Programming for the JVM.":http://ociweb.com/jnb/jnbMar2009.html by R. Mark Volkmann.
+* For an even more extensive introduction, get the beta version of the book "Programming Clojure":http://www.pragprog.com/titles/shcloj/programming-clojure by Stuart Halloway.
+
+
 *To build and use Incanter, run the following commands from the Incanter directory:* 
 
 * Build incanter.jar: @ant@
 * Run unit tests: @tests/runtests.clj@ 
 * Generate API docs: @bin/generate_docs.clj@
 * Start the Clojure shell (aka the REPL) from the Incanter directory: @bin/clj@
+* From the Clojure shell, load the Incanter libraries: @(use '(incanter core stats datasets charts))@
+* Generate some random data and plot a histogram: @(view (histogram (sample-normal 1000)))@
+* See the next section for more examples
 
 (Note: the @bin/clj@ and @*.clj@ scripts won't run on Windows systems as is. Although, the Clojure code contained in the @*.clj@ scripts can be run from the Clojure shell.)
 
-
-*Additional Clojure resources*
-
-* For a great introduction to programming in Clojure, read "Clojure - Functional Programming for the JVM.":http://ociweb.com/jnb/jnbMar2009.html by R. Mark Volkmann.
-* For an even more extensive introduction, get the beta version of the book "Programming Clojure":http://www.pragprog.com/titles/shcloj/programming-clojure by Stuart Halloway.
 
 *Incanter examples*
 
