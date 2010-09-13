@@ -40,7 +40,7 @@ For a great introduction to programming in Clojure, read "Clojure - Functional P
 
 h2. Getting started with Incanter
 
-Start the Clojure shell (aka the REPL) from the Incanter directory: @bin/clj@. (Note: @bin/clj@ is a _bash_ script, and won't run on Windows systems as is.)
+Start the Clojure shell (aka the REPL) from the Incanter directory: @bin/clj@ (or @bin\clj.bat@ on Windows).
 
 From the Clojure shell, load the Incanter libraries: <pre><code>(use '(incanter core stats charts))</code></pre>
 
