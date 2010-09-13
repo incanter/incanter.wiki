@@ -78,6 +78,17 @@ Clojure's filter function can be used to filter rows:
 <pre><code>(filter #(> (nth % 1) 4) A) ; returns the rows where the second column is greater than 4.</code></pre>
 
 
+h2. Destructuring Matrices
+
+Matrices can be destructured by rows. The following returns a hashmap with entries for each row:
+<pre><code>(let [[row1 row2 row3] A]
+  {:r1 row1 :r2 row2 :r3 row3})</code></pre>
+
+To destructure by columns, transpose the matrix:
+<pre><code>(let [[col1 col2 col3] (trans A)]
+  {:x1 col1 :x2 col2 :x3 col3})</code></pre>
+
+
 h2. References
 
 For further information on using matrices in Incanter see:
