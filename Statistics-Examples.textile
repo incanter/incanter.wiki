@@ -119,6 +119,80 @@ The Bayesian CI for b2:
 ;;returns (-0.928 0.197)</code></pre>
 
 
+h2. Permutation Tests
+
+Now let's compare the means of the treatments with a permutation test. Load the necessary libraries:
+
+<pre><code>(use '(incanter core stats datasets charts))</code></pre>
+
+Load the plant-growth data set.
+<pre><code>(def data (to-matrix (get-dataset :plant-growth)))</code></pre>
+
+Break the first column of the data into groups based on treatment type (second column) using the @group-by@ function.
+<pre><code>(def groups (group-by data 1 :cols 0))</code></pre>
+
+Define a function to calculate the difference in means between two sequences.
+<pre><code>(defn means-diff [x y] (minus (mean x) (mean y)))</code></pre>
+
+Calculate the difference in sample means between the two groups.
+<pre><code>(def samp-mean-diff (means-diff (first groups) (second groups))) ;; 0.371</code></pre>
+
+Now create 1000 permuted versions of the original two groups using the @sample-permutations@ function,
+<pre><code>(def permuted-groups (sample-permutations 1000 (first groups) (second groups)))</code></pre>
+
+and calculate the difference of means of the 1000 samples by mapping the @means-diff@ function, defined earlier, over the rows returned by @sample-permutations@.
+<pre><code>(def permuted-means-diffs1 (map means-diff (first permuted-groups) (second permuted-groups)))</code></pre>
+
+This returns a sequence of differences in the means of the two groups.
+
+Now calculate the proportion of values that are greater than the original sample means-difference. Use the @indicator@ function to generate a sequence of ones and zeros, where one indicates a value of the permuted-means-diff sequence is greater than the original sample mean, and zero indicates a value that is less. 
+
+Then take the @mean@ of this sequence, which gives the proportion of times that a value from the permuted sequences are more extreme than the original sample mean (i.e. the p-value).
+<pre><code>(mean (indicator #(> % samp-mean-diff) permuted-means-diffs1)) ;; 0.088</code></pre>
+
+The calculated p-value is 0.088, meaning that 8.8% of the permuted sequences had a difference in means at least as large as the difference in the original sample means. Therefore there is no evidence (at an alpha level of 0.05) that the means of the control and treatment-one are statistically significantly different.
+
+Calculate a 95% interval of the permuted differences. If the original sample means-difference is outside of this range, there is evidence that the two means are statistically significantly different.
+<pre><code>(quantile permuted-means-diffs1 :probs [0.025 0.975]) ;; (-0.606 0.595)</code></pre>
+
+The original sample mean difference was 0.371, which is inside the range (-0.606 0.595) calculated above. This is further evidence that treatment one's mean is not statistically significantly different than the control.
+
+Plot a histogram of the permuted-means-diffs values.
+
+<pre><code>(view (histogram permuted-means-diffs1))</code></pre>
+
+Now, calculate the p-values for the difference in means between the control and treatment two.
+<pre><code>(def permuted-groups (sample-permutations 1000 (first groups) (last groups)))
+(def permuted-means-diffs2 (map means-diff (first permuted-groups) (second permuted-groups)))
+(def samp-mean-diff (means-diff (first groups) (last groups))) ;; -0.4939
+(mean (indicator #(< % samp-mean-diff) permuted-means-diffs2)) ;; 0.022
+(quantile permuted-means-diffs2 :probs [0.025 0.975]) ;; (-0.478 0.466)</code></pre>
+
+The calculated p-value is 0.022, meaning that only 2.2% of the permuted sequences had a difference in means at least as large as the difference in the original sample means. Therefore there is evidence (at an alpha level of 0.05) that the means of the control and treatment-two are statistically significantly different.
+
+The original sample mean difference between the control and treatment two was -0.4939, which is outside the range (-0.478 0.466) calculated above. This is further evidence that treatment two's mean is statistically significantly different than the control.
+
+
+
+Finally, calculate the p-values for the difference in means between the treatment one and treatment two.
+<pre><code>(def permuted-groups (sample-permutations 1000 (second groups) (last groups)))
+(def permuted-means-diffs3 (map means-diff (first permuted-groups) (second permuted-groups)))
+(def samp-mean-diff (means-diff (second groups) (last groups))) ;; -0.865
+(mean (indicator #(< % samp-mean-diff) permuted-means-diffs3)) ;;  0.002
+(quantile permuted-means-diffs3 :probs [0.025 0.975]) ;; (-0.676 0.646)</code></pre>
+
+The calculated p-value is 0.002, meaning that only 0.2% of the permuted sequences had a difference in means at least as large as the difference in the original sample means. Therefore there is evidence (at an alpha level of 0.05) that the means of the treatment-one and treatment-two are statistically significantly different.
+
+The original sample mean difference between the control and treatment two was -0.865, which is outside the range (-0.676 0.646) calculated above. This is further evidence that treatment two's mean is statistically significantly different than the treatment one's.
+
+
+Plot box-plots of the three permuted-means-diffs sequences
+<pre><code>(doto (box-plot permuted-means-diffs1)
+      (add-box-plot permuted-means-diffs2)
+      (add-box-plot permuted-means-diffs3)
+      view)</code></pre>
+
+
 
 
 h2. Principal Components Analysis
