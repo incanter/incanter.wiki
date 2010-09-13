@@ -1,28 +1,48 @@
-<img src="http://incanter.org/images/examples/sample_line_plot.png" />
+
+h2. Line Plots
+
 <script src="http://gist.github.com/98560.js"></script>
+<img src="http://incanter.org/images/examples/sample_line_plot.png" />
 
-
-<img src="http://incanter.org/images/examples/gamma_pdf.png" />
 <script src="http://gist.github.com/98686.js"></script>
+<img src="http://incanter.org/images/examples/gamma_pdf.png" />
 
-<img src="http://incanter.org/images/examples/gamma_cdf.png" />
 <script src="http://gist.github.com/98676.js"></script>
+<img src="http://incanter.org/images/examples/gamma_cdf.png" />
 
-<img src="http://incanter.org/images/examples/gamma_box_plot.png" />
+
+h2. Box Plots
+
 <script src="http://gist.github.com/98678.js"></script>
+<img src="http://incanter.org/images/examples/gamma_box_plot.png" />
 
-<img src="http://incanter.org/images/examples/gamma_hist.png" />
+
+h2. Histograms
+
 <script src="http://gist.github.com/98680.js"></script>
+<img src="http://incanter.org/images/examples/gamma_hist.png" />
 
-<img src="http://incanter.org/images/examples/mvn_scatter_plot.png" />
+
+h2. Scatter Plots
+
 <script src="http://gist.github.com/99153.js"></script>
+<img src="http://incanter.org/images/examples/mvn_scatter_plot.png" />
 
+
+h2. QQ Plots
+
+<script src="http://gist.github.com/98700.js"></script>
 <img src="http://incanter.org/images/examples/qq_normal.png" />
 <img src="http://incanter.org/images/examples/qq_exp.png" />
-<script src="http://gist.github.com/98700.js"></script>
 
-<img src="http://incanter.org/images/examples/trace_plot.png" />
+
+h2. Trace Plots
+
 <script src="http://gist.github.com/98705.js"></script>
+<img src="http://incanter.org/images/examples/trace_plot.png" />
 
-<img src="http://incanter.org/images/examples/bland_altman_plot.png" />
+
+h2. Bland-Altman Plots
+
 <script src="http://gist.github.com/98691.js"></script>
+<img src="http://incanter.org/images/examples/bland_altman_plot.png" />
