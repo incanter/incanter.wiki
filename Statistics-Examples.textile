@@ -1,5 +1,4 @@
 
-
 * <a href="#ttest">Student's t-test</a>
 * <a href="#linreg">Linear regression with dummy variables</a>
 * <a href="#blinreg">Bayesian linear regression</a>
@@ -173,13 +172,16 @@ Calculate a 95% interval of the permuted differences. If the original sample mea
 
 The original sample mean difference was 0.371, which is inside the range (-0.606 0.595) calculated above. This is further evidence that treatment one's mean is not statistically significantly different than the control.
 
-Plot a histogram of the permuted-means-diffs values.
-
-<pre><code>(view (histogram permuted-means-diffs1))</code></pre>
+Plot a histogram of the permuted-means-diffs using the density option, instead of the default frequency, and then add a normal pdf curve with the mean and sd of permuted-means-diffs data for a visual comparison.
+<pre><code>(doto (histogram permuted-means-diffs1 :density true)
+      (add-lines (range -1 1 0.01) (pdf-normal (range -1 1 0.01) 
+                                               :mean (mean permuted-means-diffs1) 
+                                               :sd (sd permuted-means-diffs1)))
+      view)</code></pre>
 
 <img src="http://incanter.org/images/examples/plant_grwth_perm_hist1.png" />
 
-Now, calculate the p-values for the difference in means between the control and treatment two.
+The permuted data looks normal. Now, calculate the p-values for the difference in means between the control and treatment two.
 <pre><code>(def permuted-groups (sample-permutations 1000 (first groups) (last groups)))
 (def permuted-means-diffs2 (map means-diff (first permuted-groups) (second permuted-groups)))
 (def samp-mean-diff (means-diff (first groups) (last groups))) ;; -0.4939
