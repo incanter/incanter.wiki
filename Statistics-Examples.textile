@@ -1,3 +1,11 @@
+
+* <a href="#ttest">Student's t-test</a>
+* <a href="#linreg">Linear regression with dummy variables</a>
+* <a href="#blinreg">Bayesian linear regression</a>
+* <a href="#ptest">Permutation tests</a>
+* <a href="#pca">Principal components analysis</a>
+
+<a name="ttest"></a>
 h2. Student's t-test
 
 
@@ -33,7 +41,7 @@ Print the p-values of the three groups,
 Based on these results the third group (treatment 2) is statistically significantly different from both the first group (control) and the second group (treatment 1).  However, treatment 1 is not statistically significantly different than the control group.
 
 
-
+<a name="linreg"></a>
 h2. Linear Regression with Dummy Variables
 
 
@@ -68,8 +76,9 @@ The third coefficient (-0.371) represents the difference between the control and
 
 Unlike the t-tests comparing the two treatments with the control, the regression does not provide evidence that either treatment is significantly different than the control.
 
-
+<a name="blinreg"></a>
 h2. Bayesian Sampling of Model Parameters
+
 
 Sample distributions of the parameters from the previous linear-model can be obtained through Gibbs sampling with the @sample-model-params@ function. The estimates of the parameters, their standard errors, and confidence intervals can then be estimated from the resulting empirical distributions.
 
@@ -119,7 +128,9 @@ The Bayesian CI for b2:
 ;;returns (-0.928 0.197)</code></pre>
 
 
+<a name="ptest"></a>
 h2. Permutation Tests
+
 
 Now let's compare the means of the treatments with a permutation test. Load the necessary libraries:
 
@@ -197,8 +208,9 @@ Plot box-plots of the three permuted-means-diffs sequences
 <img src="http://incanter.org/images/examples/plant_grwth_box.png" />
 
 
-
+<a name="pca"></a>
 h2. Principal Components Analysis
+
 
 The following is an example of using principal components analysis to project four dimensions of Edgar Anderson's Iris data onto two dimensions formed from the first two principal components, and then plotting the data with each species a different color in order to better see clustering.
 <br />
