@@ -34,6 +34,43 @@ Based on these results the third group (treatment 2) is statistically significan
 
 
 
+h2. Linear Regression with Dummy Variables
+
+
+Let's compare the means of the treatments with the control group using linear regression,
+where each group is identified with dummy variables as follows: control group (b1 = 0, b2 = 0), 
+treatment one (b1 = 0, b2 = 1), and treatment two (b1 = 1, b2 = 0).
+
+<pre><code>(use '(incanter core stats datasets))</code></pre>
+
+Load the plant-growth data and create dummy variables representing the groups using the @:dummies@ option of the @to-matrix@ function.
+
+<pre><code>(def plant-growth (to-matrix (get-dataset :plant-growth) :dummies true))</code></pre>
+
+Run the regression with the @linear-model@ function.
+
+<pre><code>(def y (sel plant-growth :cols 0))
+(def x (sel plant-growth :cols [1 2]))
+(def lm (linear-model y x))</code></pre>
+
+Check the p-value of the F statistics for overall model fit:
+
+<pre><code>(:f-prob lm) ;; returns 0.016</code></pre>
+
+The model fits at a alpha level of 0.05, now check the estimates of the coefficients and p-values of the t-statistics for each coefficient:
+
+<pre><code>(:coefs lm) ;; returns (5.032 0.494 -0.371)
+(:t-probs lm) ;; returns (0.0 0.088 0.194)</code></pre>
+
+The first coefficient (the intercept), with a value of 5.032, represents the mean of the control group, since that is the reference group (b1 = 0, b2 = 0), and is statistically significantly different from zero. 
+The second coefficient (0.494) represents represents the difference between treatment two (b1 = 1,  b2 = 0) and the control, but it is not statistically significantly different from zero, at a 0.05 alpha level, with a p-value of 0.08. 
+The third coefficient (-0.371) represents the difference between the control and treatment one (b1 = 0, b2 = 1), it is also not significant. 
+
+Unlike the t-tests comparing the two treatments with the control, the regression does not provide evidence that either treatment is significantly different than the control.
+
+
+
+
 h2. Principal Components Analysis
 
 The following is an example of using principal components analysis to project four dimensions of Edgar Anderson's Iris data onto two dimensions formed from the first two principal components, and then plotting the data with each species a different color in order to better see clustering.
