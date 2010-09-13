@@ -37,9 +37,8 @@ Finally, the motivation for creating Incanter is to provide R-like semantics (if
 ** Run @examples/run_prob_plots.clj@ to generate example probability distribution plots
 * See @tests/test-cases.clj@ 
 ** Run @tests/runtests.clj@ to run test cases
-* See Incanter github gists
-** "line-plot example":http://gist.github.com/98560 and its "output":http://incanter.org/images/examples/sample_line_plot.png
-
+* See Incanter wiki
+** "Sample plots":http://wiki.github.com/liebke/incanter/sample-plots-in-incanter
 
 
 *Documentation*
