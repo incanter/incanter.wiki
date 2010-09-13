@@ -92,7 +92,7 @@ View histograms of the distributions of the coefficients:
 
 <img src="http://incanter.org/images/examples/plant_grwth_b2_hist.png" />
 
-Compare the estimates of the coefficients from the OLS and the Bayesian estimates:
+Compare the OLS and Bayesian estimates of the coefficients:
 
 <pre><code>(map mean (trans (:coefs samp-params))) ;; returns (5.033 0.494 -0.374)
 (:coefs lm) ;; returns (5.032 0.494 -0.371)</code></pre>
