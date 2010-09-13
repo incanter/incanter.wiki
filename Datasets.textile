@@ -14,7 +14,7 @@ To load and view Edgar Anderson's Iris dataset:
 (def iris (get-dataset :iris))
 (view iris)
 </code></pre>
-<img src="http://incanter.org/images/examples/iris_data.tiff" />
+<img src="http://incanter.org/images/examples/iris_data.jpg" />
 <br />
 
 
@@ -26,14 +26,14 @@ numeric codes or dummy variables, using the @to-matrix@ function.
 <pre><code>(def iris-mat (to-matrix iris))
 (view iris-mat)
 </code></pre>
-<img src="http://incanter.org/images/examples/iris_mat.tiff" />
+<img src="http://incanter.org/images/examples/iris_mat.jpg" />
 <br />
 
 To convert the 'Species' column to two binary dummy-variables use the @dummies@ option.
 <pre><code>(def iris-dummy (to-matrix iris :dummies true))
 (view iris-dummy)
 </code></pre>
-<img src="http://incanter.org/images/examples/iris_dummy.tiff" />
+<img src="http://incanter.org/images/examples/iris_dummy.jpg" />
 
 
 
