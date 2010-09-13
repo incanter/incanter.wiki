@@ -1,4 +1,3 @@
-
 h2. Reading Datasets
 
 
@@ -35,6 +34,20 @@ To convert the 'Species' column to two binary dummy-variables use the @dummies@ 
 (view iris-dummy)
 </code></pre>
 <img src="http://incanter.org/images/examples/iris_dummy.tiff" />
+
+
+
+h2. Saving Data
+
+Datasets and matrices can be written to a file using the @save@ function. 
+<pre><code>(save iris "/tmp/iris.csv")</code></pre>
+The default delimiter is a comma, but other delimiters can be selected with the @:delim@
+options. Dataset headers are written to the file automatically, but headers can be specified
+for matrices with the @:header@ option.
+<pre><code>(save iris-mat "/tmp/iris_mat.csv" 
+  :header ["Sepal.Length" "Sepal.Width" "Petal.Length" "Petal.Width" "Species"])</code></pre>
+
+The @:append@ option can be used to append instead of overwriting an existing file.
 
 
 h2. References
