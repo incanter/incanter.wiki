@@ -19,6 +19,9 @@ Plot PDFs of different normal distributions:
       (add-lines x (pdf-normal x :mean -2 :sd (sqrt 0.5)))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/normal_pdf.png" />
+
+
 h3. Normal CDF
 
 Plot CDFs of different normal distributions
@@ -31,6 +34,8 @@ Plot CDFs of different normal distributions
       (add-lines x (cdf-normal x :sd (sqrt 5.0)))
       (add-lines x (cdf-normal x :mean -2 :sd (sqrt 0.5)))
       view)</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/normal_cdf.png" />
 
 
 h3. Sampling Normal Distributions
@@ -45,12 +50,17 @@ Make box-plots for each of the normal distributions
       (add-box-plot (sample-normal 1000 :mean -2 :sd (sqrt 0.5)))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/normal_box.png" />
+
 
 Make a histogram of a sample of 1000 standard normal deviates
 
 <pre><code>(view (histogram (sample-normal 1000) 
         :title "Normal Histogram (mean, sd)"
         :legend true))</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/normal_hist.png" />
+
 
 h3. Normal Quantiles
 
@@ -66,6 +76,8 @@ Plot the inverse of the normal distribution
       (add-lines p (quantile-normal p :sd (sqrt 5.0)))
       (add-lines p (quantile-normal p :mean -2 :sd (sqrt 0.5)))
       view)</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/normal_quant.png" />
 
 
 
@@ -89,6 +101,8 @@ Plot the PDFs of different gamma distributions:
       (add-lines x (pdf-gamma x :shape 9 :rate 0.5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/gamma_pdf.png" />
+
 h3. Gamma CDF
 
 Plot CDFs of different gamma distributions.
@@ -103,6 +117,9 @@ Plot CDFs of different gamma distributions.
       (add-lines x (cdf-gamma x :shape 9 :rate 0.5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/gamma_cdf.png" />
+
+
 h3. Sampling Gamma Distributions
 
 Make box-plots for each of the gamma distributions
@@ -116,12 +133,15 @@ Make box-plots for each of the gamma distributions
       (add-box-plot (sample-gamma 1000 :shape 9 :rate 0.5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/gamma_box.png" />
+
 
 Make a histogram of a sample of 1000 Gamma deviates
 
 <pre><code>(view (histogram (sample-gamma 1000 :shape 1 :rate 2) 
         :title "Gamma Histogram"))</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/gamma_hist.png" />
 
 
 
@@ -144,6 +164,9 @@ Plot PDFs of different beta distributions.
       (add-lines x (pdf-beta x :alpha 2 :beta 5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/beta_pdf.png" />
+
+
 h3. Beta CDF
 
 Plot CDFs of different beta distributions.
@@ -158,6 +181,7 @@ Plot CDFs of different beta distributions.
       (add-lines x (cdf-beta x :alpha 2 :beta 5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/beta_cdf.png" />
 
 h3. Sampling Beta Distributions
 
@@ -172,12 +196,14 @@ Make box-plots for each of the Beta distributions.
       (add-box-plot (sample-beta 1000 :alpha 2 :beta 5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/beta_box.png" />
 
 Make a histogram of a sample of 1000 beta deviates.
 
 <pre><code>(view (histogram (sample-beta 1000 :alpha 5 :beta 1) 
         :title "Beta Histogram (alpha,beta)"))</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/beta_hist.png" />
 
 
 
@@ -201,6 +227,8 @@ Plot the PDFs of different chi square distributions.
       (add-lines x (pdf-chisq x :df 5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/chisq_pdf.png" />
+
 
 h3. Chi Square CDF
 
@@ -217,6 +245,8 @@ Plot CDFs for different chi square distributions.
       (add-lines x (cdf-chisq x :df 5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/chisq_cdf.png" />
+
 
 h3. Sampling Chi Square Distributions
 
@@ -231,12 +261,15 @@ Make box-plots for each of the chi square distributions.
       (add-box-plot (sample-chisq 1000 :df 5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/chisq_box.png" />
+
 
 Make a histogram of a sample of 1000 chi square deviates.
 
 <pre><code>(view (histogram (sample-chisq 1000 :df 1) 
         :title "Chi Square Histogram"))</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/chisq_hist.png" />
 
 
 
@@ -262,6 +295,9 @@ Plot PDFs of different Student's T distribution.
       (add-lines x (pdf-t x :df 1000))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/t_pdf.png" />
+
+
 h3. Student's T CDF
 
 Plot CDFs of different Student's T distribution.
@@ -277,6 +313,9 @@ Plot CDFs of different Student's T distribution.
       (add-lines x (cdf-t x :df 1000))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/t_cdf.png" />
+
+
 h3. Sampling Student's T Distributions
 
 Make box-plots for each of the Student's t distributions.
@@ -290,10 +329,15 @@ Make box-plots for each of the Student's t distributions.
       (add-box-plot (sample-t 1000 :df 1000))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/t_box.png" />
+
 
 Make a histogram of a sample of 1000 Chi Square deviates.
 
 <pre><code>(view (histogram (sample-t 1000 :df 10) :title "Student's t Histogram"))</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/t_hist.png" />
+
 
 h3. Student's T Quantiles
 
@@ -311,6 +355,7 @@ Plot the quantiles of the Student's t distribution.
       (add-lines p (quantile-t p :df 50))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/t_quant.png" />
 
 
 h2. Exponential Distributions
@@ -331,6 +376,9 @@ Plot PDFs for different exponential distributions.
       (add-lines x (pdf-exp x :rate 1.5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/exp_pdf.png" />
+
+
 h3. Exponential CDF
 
 Plot CDFs for different exponential distributions.
@@ -344,6 +392,8 @@ Plot CDFs for different exponential distributions.
       (add-lines x (cdf-exp x :rate 1.5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/exp_cdf.png" />
+
 
 h3. Sampling Exponential Distributions
 
@@ -356,12 +406,16 @@ Make box-plots for each of the Exponentials distributions.
       (add-box-plot exp-box-plot (sample-exp 1000 :rate 1.5))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/exp_box.png" />
+
 
 Make a histogram of a sample of 1000 Exponential deviates.
 
 <pre><code>(view (histogram (sample-exp 1000 :rate 1.5) 
         :title "Exponential Histogram (rate)"
         :nbins 20))</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/exp_hist.png" />
 
 
 h2. Uniform Distributions
@@ -378,6 +432,9 @@ Plot of the uniform PDF
                  :y-label "Density")
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/unif_pdf.png" />
+
+
 h3. Uniform CDF
 
 Plot of the uniform CDF
@@ -386,6 +443,8 @@ Plot of the uniform CDF
                  :title "Uniform CDF" 
                  :y-label "Probability")
       view)</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/unif_cdf.png" />
 
 
 h3. Sampling Uniform Distributions
@@ -396,6 +455,7 @@ Make a histogram of a sample of 1000 standard normal deviates.
 (view (histogram (sample-uniform 1000 :min 0 :max 100 :integers true) 
                  :title "Uniform Histogram"))</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/unif_hist.png" />
 
 
 h2. F Distributions
@@ -416,6 +476,9 @@ Plots of PDFs of different F distributions.
       (add-lines x (pdf-f x :df1 100 :df2 100))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/f_pdf.png" />
+
+
 h3. F CDF
 
 Plots of CDFs of different F distributions
@@ -430,6 +493,7 @@ Plots of CDFs of different F distributions
       (add-lines x (cdf-f x :df1 100 :df2 100))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/f_cdf.png" />
 
 
 h1. Discrete Distributions
@@ -453,6 +517,8 @@ Plot PDFs of different binomial distributions.
       (add-points x2 (pdf-binomial x2 :prob 1/2 :size 40))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/binom_pdf.png" />
+
 h3. Binomial CDF
 
 Plot CDFs of different binomial distributions.
@@ -464,6 +530,8 @@ Plot CDFs of different binomial distributions.
       (add-points x1 (cdf-binomial x1 :prob 0.7 :size 20))
       (add-points x2 (cdf-binomial x2 :prob 1/2 :size 40))
       view)</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/binom_cdf.png" />
 
 
 h3. Sampling Binomial Distributions
@@ -477,6 +545,8 @@ Make box-plots for each of the Binomial distributions.
       (add-box-plot (sample-binomial 1000 :prob 1/2 :size 40))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/binom_box.png" />
+
 
 Make a histogram of a sample of 1000 Exponential deviates
 
@@ -484,6 +554,7 @@ Make a histogram of a sample of 1000 Exponential deviates
         :title "Binomial Histogram"
         :nbins 10))</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/binom_hist.png" />
 
 
 
@@ -507,6 +578,9 @@ Plots of PDFs of different negative binomial distributions.
       (add-points x3 (pdf-neg-binomial x3 :prob 1/4 :size 150))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/neg_binom_pdf.png" />
+
+
 h3. Negative Binomial CDF
 
 Plots of CDFs of different negative binomial distributions.
@@ -518,6 +592,8 @@ Plots of CDFs of different negative binomial distributions.
       (add-points x1 (cdf-neg-binomial x1 :prob 2/3 :size 25))
       (add-points x1 (cdf-neg-binomial x1 :prob 3/4 :size 25))
       view)</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/neg_binom_cdf.png" />
 
 
 h3. Sampling Negative Binomial Distributions
@@ -531,6 +607,8 @@ Make box-plots for each of the Negative Binomial distributions.
       (add-box-plot (sample-neg-binomial 1000 :prob 1/2 :size 40))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/neg_binom_box.png" />
+
 
 Make a histogram of a sample of 1000 Exponential deviates.
 
@@ -538,6 +616,7 @@ Make a histogram of a sample of 1000 Exponential deviates.
         :title "Negative Binomial Histogram"
         :nbins 10))</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/neg_binom_hist.png" />
 
 
 
@@ -558,6 +637,9 @@ Plots of PDFs of different poisson distributions.
       (add-points x1 (pdf-poisson x1 :lambda 10))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/poisson_pdf.png" />
+
+
 h3. Poisson CDF
 
 Plots of CDFs of different poisson distributions.
@@ -568,6 +650,9 @@ Plots of CDFs of different poisson distributions.
       (add-points x1 (cdf-poisson x1 :lambda 4))
       (add-points x1 (cdf-poisson x1 :lambda 10))
       view)</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/poisson_cdf.png" />
+
 
 h3. Sampling Poisson Distributions
 
@@ -580,9 +665,13 @@ Make box-plots for each of the Poisson distributions.
       (add-box-plot (sample-poisson 1000 :lambda 10))
       view)</code></pre>
 
+<img src="http://incanter.org/images/examples/prob/poisson_box.png" />
+
 
 Make a histogram of a sample of 1000 Exponential deviates.
 
 <pre><code>(view (histogram (sample-poisson 1000 :lambda 10)
         :title "Poisson Histogram (lambda)"
         :nbins 10))</code></pre>
+
+<img src="http://incanter.org/images/examples/prob/poisson_hist.png" />
