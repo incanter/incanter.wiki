@@ -162,7 +162,7 @@ Plot PDFs of different normal distributions:
 
 <pre><code>(def x (range -3 3 0.01))
 
-(doto (line-plot x (pdf-normal x) 
+(doto (xy-plot x (pdf-normal x) 
                  :title "Normal PDF"
                  :y-label "Density"
                  :legend true)
@@ -178,7 +178,7 @@ h3. Normal CDF
 
 Plot CDFs of different normal distributions
 
-<pre><code>(doto (line-plot x (cdf-normal x) 
+<pre><code>(doto (xy-plot x (cdf-normal x) 
                  :title "Normal CDF"
                  :y-label "Probability"
                  :legend true)
@@ -219,7 +219,7 @@ h3. Normal Quantiles
 Plot the inverse of the normal distribution
 
 <pre><code>(def p (range 0.01 1 0.01))
-(doto (line-plot p (quantile-normal p) 
+(doto (xy-plot p (quantile-normal p) 
                  :title "Normal Inverse" 
                  :x-label "Probability" 
                  :y-label "X"
@@ -244,7 +244,7 @@ h3. Gamma PDF
 Plot the PDFs of different gamma distributions:
 
 <pre><code>(def x (range 0 20 0.1))
-(doto (line-plot x (pdf-gamma x :shape 1 :rate 2) 
+(doto (xy-plot x (pdf-gamma x :shape 1 :rate 2) 
                  :legend true
                  :title "Gamma PDF"
                  :y-label "Density")
@@ -260,7 +260,7 @@ h3. Gamma CDF
 
 Plot CDFs of different gamma distributions.
 
-<pre><code>(doto (line-plot x (cdf-gamma x :shape 1 :rate 2) 
+<pre><code>(doto (xy-plot x (cdf-gamma x :shape 1 :rate 2) 
                  :title "Gamma CDF"
                  :legend true
                  :y-label "Probability")
@@ -308,7 +308,7 @@ h3. Beta PDF
 Plot PDFs of different beta distributions.
 
 <pre><code>(def x (range 0 1 0.01))
-(doto (line-plot x (pdf-beta x :alpha 1 :beta 1) 
+(doto (xy-plot x (pdf-beta x :alpha 1 :beta 1) 
                  :title "Beta PDF"
                  :y-label "Density"
                  :legend true)
@@ -325,7 +325,7 @@ h3. Beta CDF
 
 Plot CDFs of different beta distributions.
 
-<pre><code>(doto (line-plot x (cdf-beta x :alpha 1 :beta 1) 
+<pre><code>(doto (xy-plot x (cdf-beta x :alpha 1 :beta 1) 
                  :title "Beta CDF"
                  :y-label "Probability"
                  :legend true)
@@ -371,7 +371,7 @@ h3. Chi Square PDF
 Plot the PDFs of different chi square distributions.
 
 <pre><code>(def x (range 0.1 8 0.01))
-(doto (line-plot x (pdf-chisq x :df 1) 
+(doto (xy-plot x (pdf-chisq x :df 1) 
                  :title "Chi Square PDF"
                  :x-label "X" 
                  :y-label "Density"
@@ -389,7 +389,7 @@ h3. Chi Square CDF
 
 Plot CDFs for different chi square distributions.
 
-<pre><code>(doto (line-plot x (cdf-chisq x :df 1) 
+<pre><code>(doto (xy-plot x (cdf-chisq x :df 1) 
                  :title "Chi Square CDF"
                  :x-label "X" 
                  :y-label "Probability"
@@ -440,7 +440,7 @@ h3. Student's T PDF
 Plot PDFs of different Student's T distribution.
 
 <pre><code>(def x (range -5 5 0.01))
-(doto (line-plot x (pdf-t x :df 1) 
+(doto (xy-plot x (pdf-t x :df 1) 
                  :title "Student's T PDF"
                  :legend true
                  :x-label "X"
@@ -458,7 +458,7 @@ h3. Student's T CDF
 
 Plot CDFs of different Student's T distribution.
 
-<pre><code>(doto (line-plot x (cdf-t x :df 1) 
+<pre><code>(doto (xy-plot x (cdf-t x :df 1) 
                  :title "Student's T CDF"
                  :legend true
                  :x-label "X"
@@ -500,7 +500,7 @@ h3. Student's T Quantiles
 Plot the quantiles of the Student's t distribution.
 
 <pre><code>(def p (range 0.05 1 0.01))
-(doto (line-plot p (quantile-t p :df 1) 
+(doto (xy-plot p (quantile-t p :df 1) 
                  :title "Student's t Quantiles (df)" 
                  :x-label "Probability" 
                  :y-label "X"
@@ -524,7 +524,7 @@ h3. Exponential PDF
 Plot PDFs for different exponential distributions.
 
 <pre><code>(def x (range 0 5 0.01))
-(doto (line-plot x (pdf-exp x :rate 1/2) 
+(doto (xy-plot x (pdf-exp x :rate 1/2) 
                  :title "Exponential PDF"
                  :x-label "X" 
                  :y-label "Density"
@@ -540,7 +540,7 @@ h3. Exponential CDF
 
 Plot CDFs for different exponential distributions.
 
-<pre><code>(doto (line-plot x (cdf-exp x :rate 1/2) 
+<pre><code>(doto (xy-plot x (cdf-exp x :rate 1/2) 
                  :title "Exponential CDF"
                  :x-label "X" 
                  :y-label "Probability"
@@ -586,7 +586,7 @@ h3. Uniform PDF
 Plot of the uniform PDF
 
 <pre><code>(def x (range 1 10.01 0.01))
-(doto (line-plot x (pdf-uniform x :min 1 :max 10) 
+(doto (xy-plot x (pdf-uniform x :min 1 :max 10) 
                  :title "Uniform PDF" 
                  :y-label "Density")
       view)</code></pre>
@@ -598,7 +598,7 @@ h3. Uniform CDF
 
 Plot of the uniform CDF
 
-<pre><code>(doto (line-plot x (cdf-uniform x :min 1 :max 10) 
+<pre><code>(doto (xy-plot x (cdf-uniform x :min 1 :max 10) 
                  :title "Uniform CDF" 
                  :y-label "Probability")
       view)</code></pre>
@@ -628,7 +628,7 @@ h3. F PDF
 Plots of PDFs of different F distributions.
 
 <pre><code>(def x (range 0 5 0.01))
-(doto (line-plot x (pdf-f x :df1 2 :df2 1) 
+(doto (xy-plot x (pdf-f x :df1 2 :df2 1) 
                  :title "F PDF"
                  :y-label "Density"
                  :legend true)
@@ -644,7 +644,7 @@ h3. F CDF
 
 Plots of CDFs of different F distributions
 
-<pre><code>(doto (line-plot x (cdf-f x :df1 1 :df2 1) 
+<pre><code>(doto (xy-plot x (cdf-f x :df1 1 :df2 1) 
                  :title "F CDF"
                  :y-label "Probability"
                  :legend true)
