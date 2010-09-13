@@ -18,7 +18,7 @@ Finally, the motivation for creating Incanter is to provide R-like semantics (if
 
 
 <br/>
-*Getting Started*
+*Getting started*
 
 * Start the Clojure shell (aka the REPL) from the Incanter directory: @bin/clj@. (Note: @bin/clj@ is a _bash_ script, and won't run on Windows systems as is.)
 * From the Clojure shell, load the Incanter libraries: <pre><code>(use '(incanter core stats datasets charts)) </code></pre>
