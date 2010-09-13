@@ -1,5 +1,4 @@
 
-
 <img src="http://incanter.org/images/examples/sample_line_plot.png" />
 <script src="http://gist.github.com/98560.js"></script>
 
@@ -15,3 +14,6 @@
 
 <img src="http://incanter.org/images/examples/gamma_hist.png" />
 <script src="http://gist.github.com/98680.js"></script>
+
+<img src="http://incanter.org/images/examples/bland_altman_plot.png" />
+<script src="http://gist.github.com/98691.js"></script>
