@@ -2,7 +2,7 @@
 * <a href="#linreg">Linear regression with dummy variables</a>
 * <a href="#blinreg">Bayesian linear regression</a>
 * <a href="#ptest">Permutation test (means difference)</a>
-* <a href="#ptest_corr">Permutation test (correlation)</a>
+* <a href="#corrptest">Permutation test (correlation)</a>
 * <a href="#pca">Principal components analysis</a>
 
 
@@ -220,7 +220,7 @@ Plot box-plots of the three permuted-means-diffs sequences
 
 
 
-<a name="ptest_corr"></a>
+<a name="corrptest"></a>
 
 h2. Permutation Test (correlation)
 
