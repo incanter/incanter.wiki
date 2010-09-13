@@ -56,3 +56,5 @@ Finally, the motivation for creating Incanter is to provide R-like semantics (if
 * "JGraph":http://www.jgraph.com/ (for future development)
 * "Clojure-Contrib":http://code.google.com/p/clojure-contrib/ (test-is, gen-html-docs, repl-utils)
 * "JLine":http://jline.sourceforge.net/
+
+(Note: see @lib/license.txt@ file for license terms of included libraries)
