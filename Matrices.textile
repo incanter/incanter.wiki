@@ -130,7 +130,8 @@ The @group-by@ function will take a matrix and one or more column indices and re
 
 Multiple columns can be used to define the groups. For instance if we use _dummy-variables_ to encode the treatment groups in the _plant-growth_ data set, we will need to use the last two indicator columns to define the groupings.
 <pre><code>(def plant-growth-dummies (to-matrix (get-dataset :plant-growth) :dummies true))
-(map mean (group-by plant-growth-dummies [1 2] :cols 0)) ;; this returns (5.032 5.526 4.661)</code></pre>
+(map mean (group-by plant-growth-dummies [1 2] :cols 0)) 
+;; this returns (5.032 5.526 4.661)</code></pre>
 
 Notice that the order of the means is not the same as before. The groups are sorted based on the value of the grouping variable ONLY when a single column value is used to define them, otherwise the order of the returned groups cannot be relied upon.
 
