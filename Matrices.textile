@@ -123,16 +123,16 @@ To destructure by columns, transpose the matrix:
 
 h2. Destructuring Matrices by Group
 
-The @group-by@ function will take a matrix and one or more column indices and return a collection of sub-matrices based on the value(s) of those columns. For instance the following code will load the sample _plant-growth_ data set, and take the mean of first column (using the @:cols@ option in @group-by@) for each of the three sub-group defined by the value of column two (the group variable).
+The @group-by@ function will take a matrix and one or more column indices and return a collection of sub-matrices based on the value(s) of those columns. For instance the following code will load the sample _plant-growth_ data set, and take the mean of the first column (using the @:cols@ option in @group-by@) for each of the three sub-group defined by the value of column two (the group variable).
 <pre><code>(use '(incanter core stats dataset))
 (def plant-growth (to-matrix (get-dataset :plant-growth)))
 (map mean (group-by plant-growth 1 :cols 0)) ;; this returns (5.032 4.661 5.526) </code></pre>
 
-Multiple columns can be used to define the groups. For instance if we use _dummy-variables_ to encode the treatment groups in the _plant-growth_ data set, we will need to use the last two columns to define the groupings.
+Multiple columns can be used to define the groups. For instance if we use _dummy-variables_ to encode the treatment groups in the _plant-growth_ data set, we will need to use the last two indicator columns to define the groupings.
 <pre><code>(def plant-growth-dummies (to-matrix (get-dataset :plant-growth) :dummies true))
 (map mean (group-by plant-growth-dummies [1 2] :cols 0)) ;; this returns (5.032 5.526 4.661)</code></pre>
 
-Notice that the order of the means is not the same as before. The groups are sorted ONLY when a single column value is used to define them, otherwise the order of the returned groups cannot be relied upon.
+Notice that the order of the means is not the same as before. The groups are sorted based on the value of the grouping variable ONLY when a single column value is used to define them, otherwise the order of the returned groups cannot be relied upon.
 
 We can also use @group-by@ in a destructuring bind (this is best done when using a single column to define the groupings so that the order of the groups will match the binding variables).
 <pre><code>;; plot the plant groups
