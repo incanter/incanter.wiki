@@ -39,6 +39,8 @@ The online documentation for most Incanter functions contain usage examples. The
 
 * See Incanter wiki
 ** "Matrices":http://wiki.github.com/liebke/incanter/matrices
+** "Datasets":http://wiki.github.com/liebke/incanter/datasets
+** "Statistics examples":http://wiki.github.com/liebke/incanter/statistics-examples
 ** "Sample plots":http://wiki.github.com/liebke/incanter/sample-plots-in-incanter
 * See the @examples/@ directory and @tests/test-cases.clj@ for additional usage examples
 ** Run @examples/run_prob_plots.clj@ to generate example probability distribution plots
