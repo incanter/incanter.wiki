@@ -93,7 +93,7 @@ or
 Select the first column of data: 
 <pre><code>(sel speed :columns 0)</code></pre>
 
-Select multiple columns:
+Select multiple columns or rows:
 <pre><code>(sel speed :columns [0 2]) ; first and third column of all rows
 (sel speed :rows (range 10) :columns (range 2)) ; first two rows of the first 10 columns
 (sel speed :rows (range 10)) ; all columns of the first 10 rows</code></pre>
