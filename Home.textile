@@ -8,7 +8,7 @@ Motivation for a Lisp-based R-like statistical environment can be found in the p
 
 Motivation for a JVM-based Lisp can be found at the "Clojure website":http://clojure.org, and screencasts of several excellent Clojure talks by the language's creator, Rich Hickey, can be found at "clojure.blip.tv":http://clojure.blip.tv. 
 
-Finally, the motivation for creating Incanter is to provide R-like semantics (if not always syntax) to the development of standalone statistical applications (with web or gui front-ends), as well as to the development of statistical applications that need to plug into an existing software infrastructure in order to consume data (from databases or other information systems) or drive other processes. Clojure's seemless integration with Java makes this kind of development much simplier than is possible in R, and Incanter's R-like semantics makes it much simplier than is possible in pure Java.
+Finally, the motivation for creating Incanter is to provide R-like semantics (if not always syntax) and interactive-programming environment  to the development of statistical applications (with web or gui front-ends), as well as to the development of statistical applications that need to plug into an existing software infrastructure in order to consume data (from databases or other information systems) or drive other processes. Clojure's seemless integration with Java makes this kind of development much simplier than is possible in R, and Incanter's R-like semantics makes it much simplier than is possible in pure Java.
 
 
 h2. Getting started with Clojure
