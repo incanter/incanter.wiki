@@ -1,7 +1,8 @@
 * <a href="#ttest">Student's t-test</a>
 * <a href="#linreg">Linear regression with dummy variables</a>
 * <a href="#blinreg">Bayesian linear regression</a>
-* <a href="#ptest">Permutation tests</a>
+* <a href="#ptest">Permutation test (means difference)</a>
+* <a href="#ptest_corr">Permutation test (correlation)</a>
 * <a href="#pca">Principal components analysis</a>
 
 
@@ -136,7 +137,7 @@ The Bayesian CI for b2:
 
 <a name="ptest"></a>
 
-h2. Permutation Tests
+h2. Permutation Test (means difference)
 
 
 Now let's compare the means of the treatments with a permutation test. Load the necessary libraries:
@@ -216,6 +217,46 @@ Plot box-plots of the three permuted-means-diffs sequences
       view)</code></pre>
 
 <img src="http://incanter.org/images/examples/plant_grwth_box.png" />
+
+
+
+<a name="ptest_corr"></a>
+
+h2. Permutation Test (correlation)
+
+Permutation tests can be used with many different statistics, including correlation. Start by loading the necessary libraries:
+<pre><code>(use '(incanter core stats charts datasets))</code></pre>
+
+Load the us-arrests data set, and extract the _assault_ and _urban population_ columns:
+<pre><code>(def data (to-matrix (get-dataset :us-arrests)))
+(def assault (sel data :cols 2))
+(def urban-pop (sel data :cols 3))</code></pre>
+
+Calculate the correlation between _assaults_ and _urban-pop_:
+<pre><code>(correlation assault urban-pop)</code></pre> 
+
+The sample correlation is 0.259, but is this value statistically significantly different from zero? To answer that, we will perform a permutation test by creating 5000 permuted samples of the two variables and then calculate the correlation between them for each sample. These 5000 values represent the distribution of correlations when the null hypothesis is true (i.e. the two variables are not correlated). We can then compare the original sample correlation with this distribution to determine if the value is too extreme to be explained by null hypothesis.
+
+Start by generating 5000 samples of permuted values for each variable:
+<pre><code>(def permuted-assault (sample-permutations 5000 assault))
+(def permuted-urban-pop (sample-permutations 5000 urban-pop))</code></pre>
+
+Now calculate the correlation between the two variables in each sample:
+<pre><code>(def permuted-corrs (map correlation permuted-assault permuted-urban-pop))</code></pre>
+
+View a histogram of the correlations
+<pre><code>(view (histogram permuted-corrs))</code></pre>
+<img src="http://incanter.org/images/examples/arrests_perm_corr.png" />
+<br/><br/>
+
+And check out the mean, standard deviation, and 95% confidence interval for the null hypothesis:
+<pre><code>(mean permuted-corrs) ;; -0.001
+(sd permuted-corrs) ;; 0.14
+(quantile permuted-corrs :probs [0.025 0.975]) ;; (-0.278 0.289)</code></pre>
+
+The values returned by the quantile function are (-0.278 0.289), which means the original sample correlation of 0.259 is within the 95% interval of the null hypothesis, so the correlation is not statistically significant at an alpha level of 0.05.
+
+
 
 
 <a name="pca"></a>
