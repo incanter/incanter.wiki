@@ -1,3 +1,5 @@
+*For an excellent chart of probability distribution relationships, see* "http://www.johndcook.com/distribution_chart.html":http://www.johndcook.com/distribution_chart.html
+
 h1. Continuous Distributions
 
 h2. Normal Distributions
