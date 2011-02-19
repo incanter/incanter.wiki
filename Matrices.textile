@@ -9,7 +9,7 @@ in turn, sequences of numbers. Equivalent to R's matrix function.
 
 To create a matrix, either pass a Clojure sequence (e.g. vector or list) of
 sequences to the matrix function:
-<pre><code>(def A (matrix [[1 2 3] [4 5 6] [7 8 9]])) ; produces a 3x3 matrix</code></pre>
+<pre><code>(def A (matrix '[[1 2 3] [4 5 6] [7 8 9]])) ; produces a 3x3 matrix</code></pre>
 
 Or pass a 'one-dimensional' sequence along with the number of desired columns:
 <pre><code>(def A2 (matrix [1 2 3 4 5 6 7 8 9] 3)) ; produces the same 3x3 matrix</code></pre>
@@ -63,7 +63,7 @@ sequences also work on matrices, include @first@, @rest@, @map@, @reduce@, @filt
 A two-dimensional matrix is a sequence of rows, which are in turn a sequence of doubles.
 
 <pre><code>(first A) ; produces a row matrix [1 2 3]
-(rest A) ; produces a sub matrix [[4 5 6] [7 8 9]]
+(rest A) ; produces a sub matrix '[[4 5 6] [7 8 9]]
 (first (first A)) ; produces 1.0
 (rest (first A)) ; produces a row matrix [2 3]</code></pre>
 
@@ -99,7 +99,7 @@ Select multiple columns or rows:
 (sel speed :rows (range 10)) ; all columns of the first 10 rows</code></pre>
 
 Exclude one or more columns or rows:
-<pre><code>(sel speed :except-columns 1) ; all columns except the second
+<pre><code>(sel speed :except-cols 1) ; all columns except the second
 (sel speed :except-rows (range 10)) ; all but the first 10 rows</code></pre>
 
 Use the filter option to return the rows where the distance (third column) is greater than 50:
@@ -113,11 +113,11 @@ Or only the first 10 even rows:
 h2. Destructuring Matrices
 
 Matrices can be destructured by rows. The following returns a hashmap with entries for each row:
-<pre><code>(let [[row1 row2 row3] A]
+<pre><code>(let '[[row1 row2 row3] A]
   {:r1 row1 :r2 row2 :r3 row3})</code></pre>
 
 To destructure by columns, transpose the matrix:
-<pre><code>(let [[col1 col2 col3] (trans A)]
+<pre><code>(let '[[col1 col2 col3] (trans A)]
   {:x1 col1 :x2 col2 :x3 col3})</code></pre>
 
 
