@@ -1,5 +1,6 @@
 * <a href="#line">Line plots</a>
 * <a href="#function">Function plots</a>
+* <a href="#parametric">Parametric function plots</a>
 * <a href="#box">Box plots</a>
 * <a href="#hist">Histograms</a>
 * <a href="#scatter">Scatter plots</a>
@@ -44,6 +45,18 @@ h2. Function Plots
 <script src="http://gist.github.com/120330.js"></script>
 <img src="http://incanter.org/images/examples/cubic_fx_plot.png" />
 <br /><br />
+
+
+<a name="parametric"></a>
+
+h2. Parametric function Plots
+
+<img src="https://f.cloud.github.com/assets/252053/5450/211b9e78-437b-11e2-9334-6004199b3d51.png" />
+<br /><br />
+
+<img src="https://f.cloud.github.com/assets/252053/5448/1293e4a0-437b-11e2-8e4e-0d4e3d4f6628.png" />
+<br /><br />
+
 
 <a name="box"></a>
 
