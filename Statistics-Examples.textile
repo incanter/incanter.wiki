@@ -22,7 +22,7 @@ First, load the plant-growth sample data set.
 Break the first column of the data into three groups based on  the treatment group variable (second column),
 <pre><code>(def groups (group-by plant-growth 1 :cols 0))</code></pre>
 
-The above 'group-by' function causes an error when using clojure 1.4. 'group-by' now requires 2 arguments.
+The above 'group-by' function causes an error. 'group-by' requires 2 arguments.
 
 and print the means of the groups
 <pre><code>(map mean groups) ;; returns (5.032 4.661 5.526)</code></pre>
