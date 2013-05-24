@@ -116,9 +116,9 @@ Other tasks:
 h2. Incanter dependencies
 
 * "Clojure":http://code.google.com/p/clojure/
-* "Clojure-Contrib":http://code.google.com/p/clojure-contrib/ 
 * "Parallel Colt":http://sites.google.com/site/piotrwendykier/software/parallelcolt
 ** "Netlib-Java":http://code.google.com/p/netlib-java/ (included with Parallel Colt)
+* "Clatrix":https://github.com/tel/clatrix
 * "JFreeChart":http://www.jfree.org/jfreechart/
 ** "JCommon":http://www.jfree.org/jcommon/ (included with JFreeChart)
 ** "GnuJaxp":http://www.gnu.org/software/classpathx/jaxp/jaxp.html (included with JFreeChart)
