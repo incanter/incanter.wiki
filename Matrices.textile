@@ -1,7 +1,8 @@
 h2. Creating Matrices
 
 The @matrix@ function returns an instance of an incanter.Matrix, which is an extension of
-cern.colt.matrix.tdouble.impl.DenseColDoubleMatrix2D that implements the Clojure
+clatrix.core.Matrix (and no longer cern.colt.matrix.tdouble.impl.DenseColDoubleMatrix2D). 
+It implements the Clojure
 interface clojure.lang.ISeq. Therefore Clojure sequence operations can
 be applied to matrices. A matrix consists of a sequence of rows, where
 each row is a one-dimensional row matrix. One-dimensional matrices are,
