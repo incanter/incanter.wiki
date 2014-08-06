@@ -39,8 +39,7 @@ Generally, most of the API changes relates to the fact, that `Incanter` is now b
 
 ## Dataset
 * `clojure.core.matrix` column-based implementation of dataset is used now. Incanter functions which duplicate `clojure.core.matrix.dataset` functions are deprecated.
-* `incanter.core/dataset` API is changed. Now it accepts column names and seq of columns, matrix, map of columns or seq of row maps as arguments.(is (= (matrix [1.0 2.0 3.0]) (matrix (long-array [1 2 3]))))
-* 
+* `incanter.core/dataset` API is changed. Now it accepts column names and seq of columns, matrix, map of columns or seq of row maps as arguments.
 * Incrementing integers (.e.g 0, 1, 2, ...) are now used as default column names.
 * Dataset is also now a matrix. `(matrix? ds)` will return true.
 * `incanter.core/col-names` is deprecated. Please use `clojure.core.matrix.dataset/column-names` instead.
