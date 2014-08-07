@@ -46,3 +46,4 @@ Generally, most of the API changes relates to the fact, that `Incanter` is now b
 * `incanter.core/conj-rows` is deprecated. Please use `clojure.core.matrix.dataset/conj-rows` instead.
 * `incanter.core/transform-col` is deprecated. Please use `clojure.core.matrix.dataset/update-column` instead.
 * `incanter.core/reorder-columns` is deprecated. Please use `clojure.core.matrix.dataset/select-columns` instead.
+* `incanter.core/sel` does not support automatic cast between strings and keywords anymore.
