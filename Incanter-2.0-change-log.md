@@ -44,7 +44,7 @@ Generally, most of the API changes relates to the fact, that `Incanter` is now b
 	
 	Example:
 	
-        **Incanter 1.5**
+	**Incanter 1.5**
 	```Clojure
 	=> (to-dataset [[1 2 3] [4 5 6]])
 
