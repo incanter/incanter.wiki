@@ -35,7 +35,7 @@ Generally, most of the API changes relates to the fact, that `Incanter` is now b
 	(vec? (matrix [[1 2 3]])) ;; false
 	```
 * API of the following functions is changes: `decomp-cholesky`, `decomp-svd`, `decomp-eigenvalue`, `decomp-lu`, `decomp-qr`. New API is described [here](https://github.com/mikera/core.matrix/wiki/Linear-algebra-API-proposal)
-
+* `with-meta` is not guaranteed to work on all matrix implementations.
 
 ### Dataset
 * `clojure.core.matrix` column-based implementation of dataset is used now.
