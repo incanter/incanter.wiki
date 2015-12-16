@@ -75,7 +75,7 @@ The following documentation covers the Incanter and Clojure APIs and the APIs of
 
 *Incanter documentation*
 * "Doc Index":http://data-sorcery.org/contents/
-* "API":http://liebke.github.com/incanter
+* "API":http://incanter.github.com/incanter
 
 
 *Related API documentation*
